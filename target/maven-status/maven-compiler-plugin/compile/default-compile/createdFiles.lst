@@ -1,0 +1,10 @@
+umg\edu\gt\editordetexto\EditorDeTexto.class
+umg\edu\gt\editordetexto\EscribirCommand.class
+umg\edu\gt\editordetexto\GuardadoTexto.class
+umg\edu\gt\editordetexto\Command.class
+umg\edu\gt\editordetexto\Main.class
+umg\edu\gt\editordetexto\Memento.class
+umg\edu\gt\editordetexto\DeshacerCommand.class
+umg\edu\gt\editordetexto\EditorIterator.class
+umg\edu\gt\editordetexto\BorrarCommand.class
+umg\edu\gt\editordetexto\GuardarArchivo.class
